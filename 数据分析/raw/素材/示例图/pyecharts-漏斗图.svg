@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="500" viewBox="0 0 820 500">
+  <rect width="820" height="500" fill="#fff"/>
+  <text x="410" y="42" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#222">营销转化漏斗（示意）</text>
+  <polygon points="150,90 670,90 625,175 195,175" fill="#4e79a7"/><polygon points="195,182 625,182 565,267 255,267" fill="#59a14f"/><polygon points="255,274 565,274 500,359 320,359" fill="#f28e2b"/><polygon points="320,366 500,366 465,445 355,445" fill="#e15759"/>
+  <g font-family="sans-serif" font-size="19" text-anchor="middle" fill="#fff"><text x="410" y="143">访问　1,000</text><text x="410" y="235">点击　500</text><text x="410" y="327">咨询　200</text><text x="410" y="415">成交　50</text></g>
+  <g font-family="sans-serif" font-size="14" fill="#555"><text x="700" y="140">每一层表示一个阶段</text><text x="700" y="166">宽度表示人数</text></g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="500" viewBox="0 0 820 500">
+  <rect width="820" height="500" fill="#fff"/>
+  <text x="410" y="42" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#222">三维散点图（示意）</text>
+  <g stroke="#444" stroke-width="2" fill="none"><path d="M220 390 L570 390 L690 320"/><path d="M220 390 L220 150"/><path d="M220 390 L100 320"/></g>
+  <g font-family="sans-serif" font-size="16" fill="#333"><text x="585" y="398">X</text><text x="200" y="140">Z</text><text x="76" y="320">Y</text></g>
+  <g stroke="#fff" stroke-width="2"><circle cx="300" cy="350" r="9" fill="#4e79a7"/><circle cx="405" cy="300" r="11" fill="#59a14f"/><circle cx="490" cy="250" r="13" fill="#f28e2b"/><circle cx="565" cy="205" r="15" fill="#e15759"/><circle cx="365" cy="235" r="10" fill="#8064a2"/><circle cx="470" cy="175" r="12" fill="#edc948"/></g>
+  <g stroke="#d8dee8" stroke-dasharray="5 5" fill="none"><path d="M300 350 L300 390"/><path d="M405 300 L405 390"/><path d="M490 250 L490 390"/><path d="M565 205 L565 390"/></g>
+  <text x="410" y="455" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#555">每个点由 [x, y, z] 三个数值确定位置</text>
+</svg>

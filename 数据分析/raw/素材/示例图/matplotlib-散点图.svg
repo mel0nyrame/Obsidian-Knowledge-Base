@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <rect width="900" height="500" fill="#fff"/>
+  <text x="440" y="35" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="600" fill="#222">学习时长与成绩（点大小、颜色也编码数据）</text>
+  <g stroke="#dce2ea" stroke-width="1"><line x1="90" y1="150" x2="760" y2="150"/><line x1="90" y1="190" x2="760" y2="190"/><line x1="90" y1="270" x2="760" y2="270"/><line x1="90" y1="350" x2="760" y2="350"/><line x1="90" y1="150" x2="90" y2="390"/></g>
+  <g stroke="#333" stroke-width="1.5"><line x1="90" y1="390" x2="760" y2="390"/><line x1="90" y1="150" x2="90" y2="390"/></g>
+  <g font-family="sans-serif" font-size="14" fill="#333" text-anchor="end"><text x="80" y="395">40</text><text x="80" y="355">50</text><text x="80" y="275">70</text><text x="80" y="195">90</text><text x="80" y="155">100</text></g>
+  <g font-family="sans-serif" font-size="14" fill="#333" text-anchor="middle"><text x="140" y="414">1</text><text x="240" y="414">2</text><text x="340" y="414">3</text><text x="440" y="414">4</text><text x="540" y="414">5</text><text x="640" y="414">6</text><text x="740" y="414">7</text></g>
+  <text x="425" y="454" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#222">学习时长（小时）</text>
+  <text x="25" y="245" text-anchor="middle" transform="rotate(-90 25 245)" font-family="sans-serif" font-size="16" fill="#222">成绩</text>
+  <g stroke="#fff" stroke-width="2"><circle cx="140" cy="342" r="8" fill="#440154"/><circle cx="240" cy="318" r="9" fill="#414487"/><circle cx="340" cy="286" r="10" fill="#2a788e"/><circle cx="440" cy="262" r="11" fill="#22a884"/><circle cx="540" cy="234" r="12" fill="#7ad151"/><circle cx="640" cy="198" r="13" fill="#fde725"/><circle cx="740" cy="350" r="12" fill="#2a788e"/></g>
+  <text x="660" y="337" font-family="sans-serif" font-size="14" fill="#9b3c36">偏离整体趋势的点</text>
+  <defs><linearGradient id="viridis" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#440154"/><stop offset="50%" stop-color="#21918c"/><stop offset="100%" stop-color="#fde725"/></linearGradient></defs>
+  <rect x="802" y="140" width="18" height="190" fill="url(#viridis)"/>
+  <g font-family="sans-serif" font-size="13" fill="#333"><text x="828" y="148">5 次</text><text x="828" y="330">1 次</text><text x="830" y="225" transform="rotate(-90 830 225)" text-anchor="middle">练习次数（颜色）</text><text x="790" y="355">s 控制点大小</text></g>
+</svg>
