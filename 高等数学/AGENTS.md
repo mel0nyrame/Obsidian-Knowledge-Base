@@ -59,7 +59,7 @@
 
 ```
 高等数学/
-├── CLAUDE.md              ← 本文件：Schema 配置
+├── AGENTS.md              ← 本文件：Schema 配置
 ├── karpathy的wiki方法论.md ← 参考文档（Wiki 模式备查）
 ├── raw/
 │   └── 素材/              ← 用户的复习笔记（按章节命名）

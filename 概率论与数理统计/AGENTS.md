@@ -9,7 +9,7 @@
 
 ```
 Harness Engineering/
-├── CLAUDE.md              ← 本文件：Schema 配置（Claude 的"说明书"）
+├── AGENTS.md              ← 本文件：Schema 配置（Claude 的"说明书"）
 ├── raw/                   ← 原始资料层（只读，不可修改）
 │   ├── README.md
 │   └── 素材/              ← 文章内嵌图片的本地存储
@@ -29,7 +29,7 @@ Harness Engineering/
 |------|------|-----------|
 | 原始资料 | `raw/` | **只有用户**，Claude 只读 |
 | 知识库 | `wiki/` | **只有 Claude**，用户可读 |
-| Schema | `CLAUDE.md` | 用户和 Claude 共同演进 |
+| Schema | `AGENTS.md` | 用户和 Claude 共同演进 |
 
 ---
 
