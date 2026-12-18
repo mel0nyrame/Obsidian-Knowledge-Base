@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="184" viewBox="0 0 520 184" role="img" aria-label="每个样本点恰好落在一个类别中">
+<rect x="1" y="1" width="518" height="182" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#172b43" font-size="17">
+<text x="24" y="31" font-weight="bold">每个样本点恰好落在一个类别中</text>
+<rect x="28" y="46" width="160" height="101" fill="#dceeff"/><rect x="188" y="46" width="132" height="101" fill="#e5f5ea"/><rect x="320" y="46" width="172" height="101" fill="#f4eaff"/>
+<g text-anchor="middle"><text x="108" y="120">{1, 2}</text><text x="254" y="120">{3, 4}</text><text x="406" y="120">{5, 6}</text></g>
+<path d="M188 46V147M320 46V147" fill="none" stroke="#475569" stroke-width="2"/>
+<rect x="28" y="46" width="464" height="101" fill="none" stroke="#475569" stroke-width="2"/>
+<g text-anchor="middle"><text x="108" y="73">A₁</text><text x="254" y="73">A₂</text><text x="406" y="73">A₃</text></g>
+<text x="260" y="172" text-anchor="middle" font-size="15">整个矩形是 Ω：三块不重叠，也没有漏掉任何点数</text>
+</g></svg>

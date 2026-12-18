@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="206" viewBox="0 0 520 206"><rect x="1" y="1" width="518" height="204" rx="12" fill="#f8fafc" stroke="#cbd5e1"/><g fill="#172b43" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17"><text x="24" y="30" font-weight="bold">独立：知道 B 发生与否，不改变 A 的概率</text>
+<text x="30" y="73">全部样本</text><text x="30" y="115">只看 B</text><text x="30" y="157">只看 Bᶜ</text>
+<g fill="#dceeff" stroke="#7198bf"><rect x="145" y="53" width="280" height="27" rx="4"/><rect x="145" y="95" width="280" height="27" rx="4"/><rect x="145" y="137" width="280" height="27" rx="4"/></g>
+<g fill="#fcb978" stroke="#a6530c"><rect x="145" y="53" width="112" height="27" rx="4"/><rect x="145" y="95" width="112" height="27" rx="4"/><rect x="145" y="137" width="112" height="27" rx="4"/></g>
+<g font-size="15"><text x="438" y="73">40%</text><text x="438" y="115">40%</text><text x="438" y="157">40%</text><text x="260" y="191" text-anchor="middle">橙色表示 A；40% 仅用于示意比例</text></g></g></svg>

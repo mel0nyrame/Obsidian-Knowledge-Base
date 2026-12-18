@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 230" width="540" height="230" role="img" aria-labelledby="title desc">
+<title id="title">条件概率：已知 B，只看 B</title><desc id="desc">灰色虚线表示 A 的边界。蓝色表示 B 的范围，橙色表示 A 和 B 的交集。</desc>
+<rect x="1" y="1" width="538" height="228" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" fill="#172b43">
+<defs><clipPath id="inside-b"><circle cx="320" cy="100" r="65"/></clipPath></defs>
+<rect x="24" y="20" width="492" height="160" rx="8" fill="#fff" stroke="#94a3b8"/>
+<text x="39" y="48">Ω</text>
+<circle cx="320" cy="100" r="65" fill="#cfe7ff"/>
+<circle cx="227" cy="100" r="65" fill="#fcb978" clip-path="url(#inside-b)"/>
+<circle cx="227" cy="100" r="65" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="320" cy="100" r="65" fill="none" stroke="#235f9c" stroke-width="2.5"/>
+<text x="201" y="107" text-anchor="middle">A</text>
+<text x="273.5" y="107" text-anchor="middle" font-size="16">A∩B</text>
+<text x="342" y="107" text-anchor="middle">B</text>
+<rect x="67" y="198" width="15" height="15" rx="3" fill="#cfe7ff" stroke="#235f9c"/><text x="91" y="211" font-size="16">分母：整个 B（含橙色）</text>
+<rect x="309" y="198" width="15" height="15" rx="3" fill="#fcb978" stroke="#a6530c"/><text x="333" y="211" font-size="16">分子：A∩B</text>
+</g></svg>

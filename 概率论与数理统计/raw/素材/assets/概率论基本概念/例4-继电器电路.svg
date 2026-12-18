@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="208" viewBox="0 0 500 208" role="img" aria-labelledby="title desc">
+<title id="title">例 4：继电器电路</title>
+<desc id="desc">L 到 R 有两路并联。下路的接点 1 和 2 串联；上路的接点 3 与接点 4、5 的并联组合串联。</desc>
+<rect x="1" y="1" width="498" height="206" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<g stroke="#235f9c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 107H86V69H130 M86 107V160H130 M158 160H304 M332 160H414V69H375 M414 107H460 M158 69H230V38H279 M230 69V100H279 M307 38H375V100H307 M130 69l22-14 M130 160l22-14 M304 160l22-14 M279 38l22-14 M279 100l22-14"/>
+</g>
+<g fill="#235f9c"><circle cx="40" cy="107" r="4"/><circle cx="86" cy="107" r="4"/><circle cx="414" cy="107" r="4"/><circle cx="460" cy="107" r="4"/><circle cx="230" cy="69" r="4"/><circle cx="375" cy="69" r="4"/><circle cx="130" cy="69" r="3.5"/><circle cx="130" cy="160" r="3.5"/><circle cx="304" cy="160" r="3.5"/><circle cx="279" cy="38" r="3.5"/><circle cx="279" cy="100" r="3.5"/></g>
+<g fill="#172b43" font-size="18" font-family="sans-serif" text-anchor="middle"><text x="40" y="133">L</text><text x="460" y="133">R</text><text x="145" y="94">3</text><text x="145" y="185">1</text><text x="318" y="185">2</text><text x="293" y="63">5</text><text x="293" y="123">4</text></g>
+</svg>
